@@ -14,6 +14,7 @@
 - [lineageos-for-gta4xlveu](https://github.com/tylxr59/lineageos-for-gta4xlveu) - Unofficial LineageOS 24 / Android 17 for Samsung Galaxy Tab S6 Lite SM-P613 (gta4xlveu): sources, installation, and OTA channel
 - [MapMe](https://github.com/tylxr59/MapMe) - A private, self-hosted map for the places you want to remember.
 - [NagaLibre](https://github.com/tylxr59/NagaLibre) - A FOSS Linux reimplementation of the Razer Naga side-button system, with onboard bindings, software macros, and a Qt desktop app.
+- [nfo](https://github.com/tylxr59/nfo) - Pebble Time 2 watchface styled like a warez-scene .nfo file, with the time set in 44 ANSI fonts. [Pebble Appstore](https://apps.repebble.com/699a87eb6ebb487b866bd243).
 - [PinHole](https://github.com/tylxr59/PinHole) - Pebble Time 2 camera viewer for go2rtc, Frigate, UniFi Protect, and JPEG snapshot endpoints.
 - [QuickAssist](https://github.com/tylxr59/QuickAssist) - Talk to Home Assistant Assist from your Pebble Time 2, with voice commands, text replies, and follow-up conversations.
 - [Waylay](https://github.com/tylxr59/Waylay) - Daily-updated planner for the cheapest Merchant's Favor and Commerce Authority reputation in WoW Forever, priced from TradeSkillMaster data. [Live site](https://tylxr59.github.io/Waylay/).
