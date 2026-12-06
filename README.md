@@ -6,6 +6,7 @@
 </div>
 
 ## Projects
+- [CookMe](https://github.com/tylxr59/CookMe) - Self-hosted cookbook that keeps every recipe as a plain Markdown file, with web import, a cooking mode, and getme integration, in one small Docker container.
 - [Cork](https://github.com/tylxr59/Cork) - Self-hosted pinboard for saving images, links, and product prices into boards, with multiple users and a bookmarklet.
 - [getme](https://github.com/tylxr59/getme) - Dead-simple, self-hosted shared list in one small Docker container, with accounts, API tokens, and a JSON API.
 - [getme for Pebble](https://github.com/tylxr59/getme-for-pebble) - Pebble Time 2 companion app for managing a self-hosted grocery list from your wrist.
