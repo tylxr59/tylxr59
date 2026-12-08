@@ -1,11 +1,18 @@
-<div align="center">
-	<p><a href="https://tylxr.com/"><img src="https://tylxr.com/img/tylxr-graffiti-logo.png"></a></p>
-	<h3>I build stuff. Sometimes it's useful!</h3>
-	<h3>I design, build, deploy, and maintain websites, applications, servers, cloud infrastructure, networks, and enterprise systems.</h3>
-	<h3><a href="https://tylxr.com/">🏠 Homepage</a> | <a href="https://github.com/tylxr59">🐙 GitHub</a> | <a rel="me" href="https://mstdn.social/@tylxr">🐘 Mastodon</a> | <a href="https://discord.com/users/210581909565079553">💬 Discord</a> | <a href="https://flickr.com/tylxr">📷 Flickr</a></h3>
-</div>
+<p align="center">
+  <a href="https://tylxr.com/">
+    <img src="card-front.png" alt="tylxr — I build stuff. Sometimes it's useful." width="640">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://tylxr.com/">Homepage</a> ·
+  <a rel="me" href="https://mstdn.social/@tylxr">Mastodon</a> ·
+  <a href="https://discord.com/users/210581909565079553">Discord</a> ·
+  <a href="https://flickr.com/tylxr">Flickr</a>
+</p>
 
 ## Projects
+
 - [CookMe](https://github.com/tylxr59/CookMe) - A self-hosted recipe box backed by plain Markdown files, with web importing and a kitchen-friendly cooking mode.
 - [Cork](https://github.com/tylxr59/Cork) - A self-hosted pinboard for organizing images, links, and product prices into boards.
 - [getme](https://github.com/tylxr59/getme) - A dead-simple self-hosted shopping list for your household, with accounts and a JSON API.
