@@ -21,6 +21,7 @@
 - [KodexBar](https://github.com/tylxr59/KodexBar) - A KDE Plasma 6 panel widget for tracking AI usage limits and credits via the CodexBar CLI.
 - [lineageos-for-gta4xlveu](https://github.com/tylxr59/lineageos-for-gta4xlveu) - Unofficial LineageOS 24 (Android 17) builds, source manifests, and OTA updates for the Galaxy Tab S6 Lite (SM-P613).
 - [MapMe](https://github.com/tylxr59/MapMe) - A private, self-hosted map for saving and organizing the places you want to remember.
+- [microleaf](https://github.com/tylxr59/microleaf) - Linux desktop app and CLI for controlling Nanoleaf panels locally, without a cloud account.
 - [nfo](https://github.com/tylxr59/nfo) - A Pebble Time 2 watchface styled like a warez-scene .nfo file, with 244 classic ANSI fonts. [Pebble Appstore](https://apps.repebble.com/699a87eb6ebb487b866bd243).
 - [PinHole](https://github.com/tylxr59/PinHole) - Check your Frigate, UniFi Protect, go2rtc, or JPEG security cameras from a Pebble Time 2.
 - [QuickAssist](https://github.com/tylxr59/QuickAssist) - Talk to Home Assistant Assist from your Pebble Time 2 with voice commands and text replies.
