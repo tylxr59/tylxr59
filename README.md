@@ -13,10 +13,10 @@
 
 ## Projects
 
-- [CookMe](https://github.com/tylxr59/CookMe) - A self-hosted recipe box backed by plain Markdown files, with web importing and a kitchen-friendly cooking mode.
 - [Cork](https://github.com/tylxr59/Cork) - A self-hosted pinboard for organizing images, links, and product prices into boards.
 - [getme](https://github.com/tylxr59/getme) - A dead-simple self-hosted shopping list for your household, with accounts and a JSON API.
 - [getme for Pebble](https://github.com/tylxr59/getme-for-pebble) - Check off and dictate items onto your self-hosted getme list from a Pebble Time 2.
+- [Grubmoire](https://github.com/tylxr59/Grubmoire) - A self-hosted recipe box backed by plain Markdown files, with web importing and a kitchen-friendly cooking mode.
 - [Hearth](https://github.com/tylxr59/Hearth) - Local Home Assistant control for Nest Gen 2 thermostats, without Google's cloud. Experimental preview.
 - [KodexBar](https://github.com/tylxr59/KodexBar) - A KDE Plasma 6 panel widget for tracking AI usage limits and credits via the CodexBar CLI.
 - [lineageos-for-gta4xlveu](https://github.com/tylxr59/lineageos-for-gta4xlveu) - Unofficial LineageOS 24 (Android 17) builds, source manifests, and OTA updates for the Galaxy Tab S6 Lite (SM-P613).
